@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local database (each computer makes its own)
+*.db
+
+# Node / React
+node_modules/
+dist/
+
+# Secrets and local settings (never upload these)
+.env
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
